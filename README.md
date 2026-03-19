@@ -1,6 +1,6 @@
 # blablatotext — web
 
-Frontend React para [blablatotext](https://github.com/mauroorias/blablatotext): transcripción y resumen automático de audio en español.
+Frontend React para [blablatotext](https://github.com/oriasmauro/blablatotext): transcripción y resumen automático de audio en español.
 
 ## Stack
 
@@ -17,13 +17,13 @@ Frontend React para [blablatotext](https://github.com/mauroorias/blablatotext): 
 
 - Node.js 20+
 - npm / pnpm / bun
-- [blablatotext API](https://github.com/mauroorias/blablatotext) corriendo (local o en AWS)
+- [blablatotext API](https://github.com/oriasmauro/blablatotext) corriendo (local o en AWS)
 
 ## Setup local
 
 ```bash
 # 1. Clonar el repo
-git clone https://github.com/mauroorias/blablatotext-web.git
+git clone https://github.com/oriasmauro/blablatotext-web.git
 cd blablatotext-web
 
 # 2. Instalar dependencias
