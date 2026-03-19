@@ -1,0 +1,18 @@
+# Build output
+dist/
+dist-ssr/
+
+# Dependencies
+node_modules/
+
+# Env files (nunca commitear .env con valores reales)
+.env
+.env.local
+.env.production
+
+# Cache
+.vite/
+*.local
+
+# OS
+.DS_Store
